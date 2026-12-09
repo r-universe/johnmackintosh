@@ -26,3 +26,6 @@
 [submodule "spccharter"]
 	path = spccharter
 	url = https://github.com/johnmackintosh/spccharter
+[submodule "tidyscotcensus"]
+	path = tidyscotcensus
+	url = https://github.com/johnmackintosh/tidyscotcensus
